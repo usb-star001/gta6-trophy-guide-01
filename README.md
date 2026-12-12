@@ -4,6 +4,10 @@
 
 # Leonida Platinum — GTA VI Trophy Guide & Tracker
 
+**[▶ Open Leonida Platinum — GTA VI Trophy Guide & Tracker in your browser](https://usb-star001.github.io/gta6-trophy-guide-01/)** — no install, works on phone and desktop.
+
+[![Leonida Platinum — GTA VI Trophy Guide & Tracker cover](screenshots/01-cover.jpg)](https://usb-star001.github.io/gta6-trophy-guide-01/)
+
 An offline, open-source guide and tracker for all **55 PlayStation 5 trophies** of Grand Theft Auto VI (1 platinum, 2 gold, 6 silver, 46 bronze; 28 hidden on PlayStation until earned). Built for the [make.fun gta6-trophy-guide-01 bounty](https://make.fun/bounty/gta6-trophy-guide-01).
 
 ## What it is
